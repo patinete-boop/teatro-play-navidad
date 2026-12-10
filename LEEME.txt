@@ -1,0 +1,5 @@
+TEATRO PLAY – Navidad
+1. Publicar index.html y la carpeta audio juntos en un alojamiento estático HTTPS, con permiso para compartir las grabaciones. No publicar en repositorios públicos sin autorización.
+2. Abrir la URL HTTPS y probar las siete pistas en Safari y Android.
+3. En BotFather, usar /newapp y seleccionar @Tvalcapa_bot (si está disponible para su propietario). Elegir nombre, descripción, imagen si se solicita, URL HTTPS y nombre corto, por ejemplo teatro. No cambiar el menú ni las funciones existentes del bot.
+4. Compartir el enlace que entregue BotFather en el grupo de compañeros. Cada teléfono controla su propia reproducción. Se necesita conexión para acceder a los audios; no se garantiza uso sin conexión.
